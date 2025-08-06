@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Payment Method Widget</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="widget-container">
+    <h2>Select the payment Method</h2>
+    <button class="payment-button" id="cardReaderBtn">*Pay via Card Reader</button>
+    <button class="payment-button" id="creditCardFormBtn">*Pay via Credit Card Form</button>
+  </div>
+
+  <div id="invoiceOutput" style="margin-top: 20px;">
+    <!-- The iframe will be injected here -->
+  </div>
+<button id="cancelProcessBtn" class="cancel-btn" style="display:none;">Cancel Process</button>
+<button id="closeBtn" class="close-btn" style="display:none;">Close</button>
+
+<img src="success.png" alt="Success" style="display:none; width: 20px; height: 20px;">
+
+<img src="cardReader.png" alt="Success" style="display:none; width: 20px; height: 20px;">
+
+  <script src="https://live.zwidgets.com/js-sdk/1.4/ZohoEmbededAppSDK.min.js"></script>
+  <script src="credit_card_form.js"></script>
+  <script src="evm.js"></script>
+
+</body>
+</html>
+
+
+

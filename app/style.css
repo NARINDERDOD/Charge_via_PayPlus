@@ -1,0 +1,124 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f5f7fa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.widget-container {
+  border: 2px solid #f4f7ff;
+  border-radius: 20px;
+  padding: 40px;
+  width: 430px;
+  text-align: center;
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.widget-container h2 {
+  font-weight: bold;
+  margin-bottom: 30px;
+  font-size: 22px;
+  color: #333;
+}
+
+.payment-button {
+  display: block;
+  width: 100%;
+  padding: 12px 0;
+  margin: 15px 0;
+  border: 2px solid #aee5f9;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: bold;
+  background: #fff;
+  color: #007bff;
+  cursor: pointer;
+  transition: background 0.3s, color 0.3s, box-shadow 0.3s;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.payment-button:hover {
+  background: #223458;
+  color: #fff;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.payment-button:focus {
+  outline: none;
+}
+
+.cancel-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 10px 20px;
+  background-color: #f44336;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+}
+
+.cancel-btn:hover {
+  background-color: #d32f2f;
+}
+
+.cancel-btn:focus {
+  outline: none;
+}
+
+.close-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 10px 20px;
+  background-color: #f44336;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+}
+
+.close-btn:hover {
+  background-color: #360b0b;
+}
+
+.close-btn:focus {
+  outline: none;
+}
+
+/* Zoho Dots Loader Styles */
+.zoho-dots-loader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.zoho-dots-loader .dot {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  opacity: 0.3;
+  animation: blink 1.4s infinite ease-in-out both;
+}
+
+.zoho-dots-loader .red    { background-color: #E62E00; animation-delay: 0s; }
+.zoho-dots-loader .green  { background-color: #009900; animation-delay: 0.2s; }
+.zoho-dots-loader .blue   { background-color: #0066CC; animation-delay: 0.4s; }
+.zoho-dots-loader .orange { background-color: #FFD200; animation-delay: 0.6s; }
+
+@keyframes blink {
+  0%, 100% { opacity: 0.3; }
+  50%      { opacity: 1; }
+}
